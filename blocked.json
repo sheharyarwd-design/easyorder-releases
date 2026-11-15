@@ -1,15 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-10-28T03:16:44",
+  "updated": "2026-11-15T11:04:40",
   "policy": {
     "heartbeat": false,
     "days": 30
   },
-  "blocked": [
-    {
-      "machine": "66BFB0831CCD1D8F",
-      "since": "2026-10-28"
-    }
-  ],
-  "sig": "7c3d437bd96d3a4fc0f982b243db6afd19a5a3d356b0ad369c7a5ea35bcaacf9"
+  "blocked": [],
+  "sig": "ac4a3e2a4e7625765b0e70766274aad70402ee6a467c11b4b018e1927ea7b487"
 }
